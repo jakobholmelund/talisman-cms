@@ -174,7 +174,7 @@
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261113.1",
-    "@tanstack/react-router": "^1.170.46",
+    "@tanstack/react-router": "^1.171.0",
     "@types/react": "^19.3.0",
     "astro": "^7.4.12",
     "drizzle-kit": "rc",
