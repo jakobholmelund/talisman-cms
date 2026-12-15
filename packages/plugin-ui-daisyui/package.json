@@ -84,6 +84,6 @@
     "daisyui": "5.7.42"
   },
   "dependencies": {
-    "@tanstack/react-router": "^1.170.46"
+    "@tanstack/react-router": "^1.171.0"
   }
 }

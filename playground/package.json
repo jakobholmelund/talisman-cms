@@ -19,7 +19,7 @@
     "@talisman-cms/plugin-stripe": "workspace:*",
     "@talisman-cms/plugin-ui-daisyui": "workspace:*",
     "@talisman-cms/plugin-ui-starwind": "workspace:*",
-    "@tanstack/react-router": "^1.170.46",
+    "@tanstack/react-router": "^1.171.0",
     "astro": "^7.4.12",
     "drizzle-orm": "rc",
     "zod": "^4.6.7",
